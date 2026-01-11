@@ -1,0 +1,37 @@
+{
+  "name": "spotify-to-youtube-playlist",
+  "version": "1.0.0",
+  "description": "Transfer Spotify playlists to YouTube Music",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "new": "ts-node src/new.ts",
+    "resume": "ts-node src/resume.ts"
+  },
+  "keywords": [
+    "spotify",
+    "youtube",
+    "playlist",
+    "music",
+    "transfer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.5",
+    "googleapis": "^140.0.1",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "spotify-web-api-node": "^5.0.2"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.11.16",
+    "@types/spotify-web-api-node": "^5.0.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
